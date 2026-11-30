@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "unit.tests",
+      "unicodeName": "unit.tests",
+      "autoRenew": true,
+      "lifecycleStatus": "registered",
+      "nameservers": {
+        "provider": "basic",
+        "hosts": ["launch1.spaceship.net", "launch2.spaceship.net"]
+      }
+    },
+    {
+      "name": "second.tests",
+      "unicodeName": "second.tests",
+      "autoRenew": false,
+      "lifecycleStatus": "registered",
+      "nameservers": {
+        "provider": "basic",
+        "hosts": ["launch1.spaceship.net", "launch2.spaceship.net"]
+      }
+    }
+  ],
+  "total": 2
+}

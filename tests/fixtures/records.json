@@ -1,0 +1,28 @@
+{
+  "items": [
+    {"type": "A", "name": "@", "ttl": 300, "address": "1.2.3.4", "group": {"type": "custom"}},
+    {"type": "A", "name": "@", "ttl": 300, "address": "1.2.3.5", "group": {"type": "custom"}},
+    {"type": "A", "name": "www", "ttl": 300, "address": "2.2.3.6", "group": {"type": "custom"}},
+    {"type": "A", "name": "*.wild", "ttl": 3600, "address": "2.2.3.7", "group": {"type": "custom"}},
+    {"type": "AAAA", "name": "@", "ttl": 600, "address": "2001:db8::1", "group": {"type": "custom"}},
+    {"type": "AAAA", "name": "@", "ttl": 600, "address": "2001:db8::2", "group": {"type": "custom"}},
+    {"type": "CAA", "name": "@", "ttl": 3600, "flag": 0, "tag": "issue", "value": "ca.unit.tests", "group": {"type": "custom"}},
+    {"type": "CAA", "name": "@", "ttl": 3600, "flag": 128, "tag": "iodef", "value": "mailto:security@unit.tests", "group": {"type": "custom"}},
+    {"type": "CNAME", "name": "cname", "ttl": 300, "cname": "target.unit.tests", "group": {"type": "custom"}},
+    {"type": "CNAME", "name": "included", "ttl": 3600, "cname": "unit.tests.", "group": {"type": "custom"}},
+    {"type": "MX", "name": "@", "ttl": 1800, "preference": 10, "exchange": "mx1.unit.tests.", "group": {"type": "custom"}},
+    {"type": "MX", "name": "@", "ttl": 1800, "preference": 20, "exchange": "mx2.unit.tests", "group": {"type": "custom"}},
+    {"type": "NS", "name": "sub", "ttl": 3600, "nameserver": "ns1.other.tests.", "group": {"type": "custom"}},
+    {"type": "NS", "name": "sub", "ttl": 3600, "nameserver": "ns2.other.tests", "group": {"type": "custom"}},
+    {"type": "SRV", "name": "sip", "ttl": 600, "service": "_sip", "protocol": "_tcp", "priority": 10, "weight": 20, "port": 30, "target": "sip.unit.tests.", "group": {"type": "custom"}},
+    {"type": "SRV", "name": "@", "ttl": 600, "service": "_imap", "protocol": "_tcp", "priority": 0, "weight": 1, "port": 143, "target": "imap.unit.tests", "group": {"type": "custom"}},
+    {"type": "TXT", "name": "txt", "ttl": 600, "value": "Bah bah black sheep", "group": {"type": "custom"}},
+    {"type": "TXT", "name": "txt", "ttl": 600, "value": "have you any wool.", "group": {"type": "custom"}},
+    {"type": "TXT", "name": "_dmarc", "ttl": 300, "value": "v=DMARC1; p=none; rua=mailto:dmarc@unit.tests", "group": {"type": "custom"}},
+    {"type": "TXT", "name": "_stray", "ttl": 300, "value": "v=DMARC1\\; p=none\\; rua=mailto:dmarc@unit.tests", "group": {"type": "custom"}},
+    {"type": "TXT", "name": "long._domainkey", "ttl": 300, "value": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA", "group": {"type": "custom"}},
+    {"type": "HTTPS", "name": "@", "ttl": 3600, "svcPriority": 1, "targetName": ".", "svcParams": "alpn=h2", "port": "_443", "scheme": "_https", "group": {"type": "custom"}},
+    {"type": "PTR", "name": "ptr", "ttl": 3600, "pointer": "host.unit.tests.", "group": {"type": "custom"}}
+  ],
+  "total": 23
+}

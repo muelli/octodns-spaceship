@@ -10,3 +10,4 @@ env/
 htmlcov/
 nosetests.xml
 octodns_spaceship_*.egg-info/
+coverage.json
