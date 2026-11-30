@@ -9,5 +9,5 @@ dist/
 env/
 htmlcov/
 nosetests.xml
-octodns_spaceship_*.egg-info/
+octodns_spaceship*.egg-info/
 coverage.json
