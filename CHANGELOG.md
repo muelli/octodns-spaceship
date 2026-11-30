@@ -1,4 +1,4 @@
-## v0.1.0 - unreleased
+## v0.1.0 - 2026-11-30
 
 First release as a package that follows the layout of the other octoDNS providers.
 
